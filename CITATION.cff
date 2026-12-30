@@ -7,6 +7,10 @@ authors:
   - family-names: "Aydoğan"
     given-names: "Gökay"
     orcid: "https://orcid.org/0000-0002-2343-9433"
+    alias: "gokayfem"
+    affiliation: "fal.ai"
+    email: "gokay@fal.ai"
+    website: "https://www.researchgate.net/profile/Goekay-Aydogan-2"
 abstract: "A tiled image-upscaling implementation built with Hugging Face Diffusers."
 keywords:
   - image upscaling
